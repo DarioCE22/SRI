@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /ej5/hotlink/
+
+# 1. Se permiten las peticiones directas (sin Referer)
+RewriteCond %{HTTP_REFERER} !^$
+# 2. Se permiten las peticiones desde páginas del propio dominio
+RewriteCond %{HTTP_REFERER} !^http://rewrite\.marisma\.intranet/ [NC]
+# 3. La propia imagen de aviso no se reescribe (evita un bucle)
+RewriteCond %{REQUEST_URI} !hotlink\.(gif|png) [NC]
+# Cualquier otra petición de una imagen recibe hotlink.png
+RewriteRule \.(gif|jpe?g|png)$ hotlink.png [NC,L]

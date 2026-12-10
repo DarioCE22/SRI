@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Se deniega el acceso (403) a una dirección concreta
+RewriteCond %{REMOTE_ADDR} ^10\.3\.0\.101$
+RewriteRule ^ - [F]

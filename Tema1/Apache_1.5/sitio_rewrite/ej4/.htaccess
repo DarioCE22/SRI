@@ -1,0 +1,9 @@
+Options FollowSymLinks
+RewriteEngine On
+RewriteBase /ej4/
+
+# Ejemplo 4: URL corta /buscar?id=hola -> busqueda/buscar.php?id=hola
+RewriteRule ^buscar$ busqueda/buscar.php [L]
+
+# Ejercicio: /buscar/hola.html -> busqueda/buscar.php?id=hola
+RewriteRule ^buscar/([^/]+)\.html$ busqueda/buscar.php?id=$1 [L]

@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /ej5/idioma/
+
+# index.php?lang=XX  ->  XX/index.php
+RewriteCond %{QUERY_STRING} lang=(\w+)
+RewriteRule ^index\.php$ %1/index.php [L]

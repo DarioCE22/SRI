@@ -1,0 +1,4 @@
+Options FollowSymLinks
+RewriteEngine On
+RewriteBase /ej3/
+RewriteRule ^([a-z]+)/([0-9]+)/([0-9]+)$ operacion.php?op=$1&op1=$2&op2=$3

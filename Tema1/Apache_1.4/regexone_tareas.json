@@ -1,0 +1,565 @@
+{
+ "capturing_groups": [
+  [
+   "capture",
+   "file_record_transcript.pdf",
+   "file_record_transcript"
+  ],
+  [
+   "capture",
+   "file_07241999.pdf",
+   "file_07241999"
+  ],
+  [
+   "skip",
+   "testfile_fake.pdf.tmp",
+   ""
+  ]
+ ],
+ "character_ranges": [
+  [
+   "match",
+   "Ana",
+   ""
+  ],
+  [
+   "match",
+   "Bob",
+   ""
+  ],
+  [
+   "match",
+   "Cpc",
+   ""
+  ],
+  [
+   "skip",
+   "aax",
+   ""
+  ],
+  [
+   "skip",
+   "bby",
+   ""
+  ],
+  [
+   "skip",
+   "ccz",
+   ""
+  ]
+ ],
+ "conditionals": [
+  [
+   "match",
+   "I love cats",
+   ""
+  ],
+  [
+   "match",
+   "I love dogs",
+   ""
+  ],
+  [
+   "skip",
+   "I love logs",
+   ""
+  ],
+  [
+   "skip",
+   "I love cogs",
+   ""
+  ]
+ ],
+ "excluding_characters": [
+  [
+   "match",
+   "hog",
+   ""
+  ],
+  [
+   "match",
+   "dog",
+   ""
+  ],
+  [
+   "skip",
+   "bog",
+   ""
+  ]
+ ],
+ "extracting_log_data": [
+  [
+   "skip",
+   "W/dalvikvm( 1553): threadid=1: uncaught exception",
+   ""
+  ],
+  [
+   "skip",
+   "E/( 1553): FATAL EXCEPTION: main",
+   ""
+  ],
+  [
+   "skip",
+   "E/( 1553): java.lang.StringIndexOutOfBoundsException",
+   ""
+  ],
+  [
+   "capture",
+   "E/( 1553):   at widget.List.makeView(ListView.java:1727)",
+   "makeView ListView.java 1727"
+  ],
+  [
+   "capture",
+   "E/( 1553):   at widget.List.fillDown(ListView.java:652)",
+   "fillDown ListView.java 652"
+  ],
+  [
+   "capture",
+   "E/( 1553):   at widget.List.fillFrom(ListView.java:709)",
+   "fillFrom ListView.java 709"
+  ]
+ ],
+ "extracting_url_data": [
+  [
+   "capture",
+   "ftp://file_server.com:21/top_secret/life_changing_plans.pdf",
+   "ftp file_server.com 21"
+  ],
+  [
+   "capture",
+   "https://regexone.com/lesson/introduction#section",
+   "https regexone.com"
+  ],
+  [
+   "capture",
+   "file://localhost:4040/zip_file",
+   "file localhost 4040"
+  ],
+  [
+   "capture",
+   "https://s3cur3-server.com:9999/",
+   "https s3cur3-server.com 9999"
+  ],
+  [
+   "capture",
+   "market://search/angry%20birds",
+   "market search"
+  ]
+ ],
+ "introduction_abcs": [
+  [
+   "match",
+   "abcdefg",
+   ""
+  ],
+  [
+   "match",
+   "abcde",
+   ""
+  ],
+  [
+   "match",
+   "abc",
+   ""
+  ]
+ ],
+ "kleene_operators": [
+  [
+   "match",
+   "aaaabcc",
+   ""
+  ],
+  [
+   "match",
+   "aabbbbc",
+   ""
+  ],
+  [
+   "match",
+   "aacc",
+   ""
+  ],
+  [
+   "skip",
+   "a",
+   ""
+  ]
+ ],
+ "letters_and_digits": [
+  [
+   "match",
+   "abc123xyz",
+   ""
+  ],
+  [
+   "match",
+   "define \"123\"",
+   ""
+  ],
+  [
+   "match",
+   "var g = 123;",
+   ""
+  ]
+ ],
+ "line_beginning_end": [
+  [
+   "match",
+   "Mission: successful",
+   ""
+  ],
+  [
+   "skip",
+   "Last Mission: unsuccessful",
+   ""
+  ],
+  [
+   "skip",
+   "Next Mission: successful upon capture of target",
+   ""
+  ]
+ ],
+ "matching_characters": [
+  [
+   "match",
+   "can",
+   ""
+  ],
+  [
+   "match",
+   "man",
+   ""
+  ],
+  [
+   "match",
+   "fan",
+   ""
+  ],
+  [
+   "skip",
+   "dan",
+   ""
+  ],
+  [
+   "skip",
+   "ran",
+   ""
+  ],
+  [
+   "skip",
+   "pan",
+   ""
+  ]
+ ],
+ "matching_decimal_numbers": [
+  [
+   "match",
+   "3.14529",
+   ""
+  ],
+  [
+   "match",
+   "-255.34",
+   ""
+  ],
+  [
+   "match",
+   "128",
+   ""
+  ],
+  [
+   "match",
+   "1.9e10",
+   ""
+  ],
+  [
+   "match",
+   "123,340.00",
+   ""
+  ],
+  [
+   "skip",
+   "720p",
+   ""
+  ]
+ ],
+ "matching_emails": [
+  [
+   "capture",
+   "tom@hogwarts.com",
+   "tom"
+  ],
+  [
+   "capture",
+   "tom.riddle@hogwarts.com",
+   "tom.riddle"
+  ],
+  [
+   "capture",
+   "tom.riddle+regexone@hogwarts.com",
+   "tom.riddle"
+  ],
+  [
+   "capture",
+   "tom@hogwarts.eu.com",
+   "tom"
+  ],
+  [
+   "capture",
+   "potter@hogwarts.com",
+   "potter"
+  ],
+  [
+   "capture",
+   "harry@hogwarts.com",
+   "harry"
+  ],
+  [
+   "capture",
+   "hermione+regexone@hogwarts.com",
+   "hermione"
+  ]
+ ],
+ "matching_filenames": [
+  [
+   "skip",
+   ".bash_profile",
+   ""
+  ],
+  [
+   "skip",
+   "workspace.doc",
+   ""
+  ],
+  [
+   "capture",
+   "img0912.jpg",
+   "img0912 jpg"
+  ],
+  [
+   "capture",
+   "updated_img0912.png",
+   "updated_img0912 png"
+  ],
+  [
+   "skip",
+   "documentation.html",
+   ""
+  ],
+  [
+   "capture",
+   "favicon.gif",
+   "favicon gif"
+  ],
+  [
+   "skip",
+   "img0912.jpg.tmp",
+   ""
+  ],
+  [
+   "skip",
+   "access.lock",
+   ""
+  ]
+ ],
+ "matching_html": [
+  [
+   "capture",
+   "<a>This is a link</a>",
+   "a"
+  ],
+  [
+   "capture",
+   "<a href='https://regexone.com'>Link</a>",
+   "a"
+  ],
+  [
+   "capture",
+   "<div class='test_style'>Test</div>",
+   "div"
+  ],
+  [
+   "capture",
+   "<div>Hello <span>world</span></div>",
+   "div"
+  ]
+ ],
+ "matching_phone_numbers": [
+  [
+   "capture",
+   "415-555-1234",
+   "415"
+  ],
+  [
+   "capture",
+   "650-555-2345",
+   "650"
+  ],
+  [
+   "capture",
+   "(416)555-3456",
+   "416"
+  ],
+  [
+   "capture",
+   "202 555 4567",
+   "202"
+  ],
+  [
+   "capture",
+   "4035555678",
+   "403"
+  ],
+  [
+   "capture",
+   "1 416 555 9292",
+   "416"
+  ]
+ ],
+ "misc_meta_characters": [
+  [
+   "match",
+   "The quick brown fox jumps over the lazy dog.",
+   ""
+  ],
+  [
+   "match",
+   "There were 614 instances of students getting 90.0% or above.",
+   ""
+  ],
+  [
+   "match",
+   "The FCC had to censor the network for saying &$#*@!.",
+   ""
+  ]
+ ],
+ "more_groups": [
+  [
+   "capture",
+   "1280x720",
+   "1280 720"
+  ],
+  [
+   "capture",
+   "1920x1600",
+   "1920 1600"
+  ],
+  [
+   "capture",
+   "1024x768",
+   "1024 768"
+  ]
+ ],
+ "nested_groups": [
+  [
+   "capture",
+   "Jan 1987",
+   "Jan 1987 1987"
+  ],
+  [
+   "capture",
+   "May 1969",
+   "May 1969 1969"
+  ],
+  [
+   "capture",
+   "Aug 2011",
+   "Aug 2011 2011"
+  ]
+ ],
+ "optional_characters": [
+  [
+   "match",
+   "1 file found?",
+   ""
+  ],
+  [
+   "match",
+   "2 files found?",
+   ""
+  ],
+  [
+   "match",
+   "24 files found?",
+   ""
+  ],
+  [
+   "skip",
+   "No files found.",
+   ""
+  ]
+ ],
+ "repeating_characters": [
+  [
+   "match",
+   "wazzzzzup",
+   ""
+  ],
+  [
+   "match",
+   "wazzzup",
+   ""
+  ],
+  [
+   "skip",
+   "wazup",
+   ""
+  ]
+ ],
+ "trimming_whitespace": [
+  [
+   "capture",
+   "\t\t\tThe quick brown fox...",
+   "The quick brown fox..."
+  ],
+  [
+   "capture",
+   "   jumps over the lazy dog.",
+   "jumps over the lazy dog."
+  ]
+ ],
+ "whitespaces": [
+  [
+   "match",
+   "1.   abc",
+   ""
+  ],
+  [
+   "match",
+   "2.\tabc",
+   ""
+  ],
+  [
+   "match",
+   "3.           abc",
+   ""
+  ],
+  [
+   "skip",
+   "4.abc",
+   ""
+  ]
+ ],
+ "wildcards_dot": [
+  [
+   "match",
+   "cat.",
+   ""
+  ],
+  [
+   "match",
+   "896.",
+   ""
+  ],
+  [
+   "match",
+   "?=+.",
+   ""
+  ],
+  [
+   "skip",
+   "abc1",
+   ""
+  ]
+ ]
+}

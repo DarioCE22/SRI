@@ -1,0 +1,4 @@
+Options FollowSymLinks
+RewriteEngine On
+RewriteBase /ej2/
+RewriteRule ^(.+)\.do$ $1.html [R,NC]
