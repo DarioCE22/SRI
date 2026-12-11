@@ -29,3 +29,7 @@ Actividades realizadas en una máquina virtual con Ubuntu 26.04 LTS (Apache 2.4,
 | [Apache #1.8](./Tema1/Apache_1.8.md) | Autenticación Digest con `htdigest` y dominios (realms) distintos por directorio |
 | [Apache #1.9](./Tema1/Apache_1.9.md) | Autenticación con usuarios guardados en MySQL mediante `mod_dbd` y `mod_authn_dbd` |
 | [Apache #1.10](./Tema1/Apache_1.10.md) | HTTPS: certificado autofirmado con OpenSSL, VirtualHost SSL, redirección a HTTPS y Let's Encrypt con Certbot |
+
+## Práctica 1.er trimestre - Servidores web
+
+La práctica del servidor web está en un repositorio aparte: [Practica-SRI](https://github.com/DarioCE22/Practica-SRI). Incluye Apache con dos dominios, WordPress, una aplicación Python (WSGI) con autenticación, AWStats y un segundo servidor nginx con PHP y phpMyAdmin.
